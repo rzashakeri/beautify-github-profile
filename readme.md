@@ -1810,6 +1810,14 @@ A GitHub Action that renders a card of your profile, and one for each repository
   </a>
 </div>
 
+### 113 . [Stats SVG](https://github.com/gh0stintheshe11/Stats-SVG)
+
+An animated, cyberpunk-styled GitHub stats card for your profile README.
+
+📍 For example :
+
+![Stats SVG Card for Torvalds](https://stats-svg.vercel.app/api/github-status?username=torvalds)
+
 ### Outdated
 <details>
  <summary><strong>Click to expand list</strong></summary>
