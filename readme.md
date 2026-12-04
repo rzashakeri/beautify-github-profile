@@ -400,6 +400,14 @@ A member count badge and a 30-day growth chart for your Discord server. Nothing 
   <img width="420" src="https://disdex.io/badge/302094807046684672/growth.svg" alt="Discord server growth chart">
 </p>
 
+### 34 . [Makerstall badge](https://github.com/juw12/makerstall)
+A small market-stall sign for your profile README that links to your stall: one page with every public project you have, its live page, its stars and, if you add them, its price and where it is listed. No sign-up and no token: type your GitHub name at [juw12.github.io/makerstall](https://juw12.github.io/makerstall/) and press **Copy the badge**.
+
+📍 For example :
+<p align="center">
+  <a href="https://juw12.github.io/makerstall/?u=juw12"><img src="https://juw12.github.io/makerstall/badge.svg" alt="My stall on Makerstall"></a>
+</p>
+
 ---
 
 </details>
