@@ -1848,6 +1848,14 @@ Turn your contribution graph into animated SVG art: candlestick stock charts, Ga
   </a>
 </div>
 
+### 112 . [AI-Atlas](https://getaiatlas.com/?ref=beautify-github-profile)
+A live card that maps your AI engineering skills across six fields (Machine Learning, Computer Vision, Data Science, NLP & LLMs, AI Agents, MLOps), scored from the code in your public repositories rather than stars or followers, with a global leaderboard rank. Map your profile once and the card updates whenever you rescan. One line of markdown, free.
+
+📍 For example :
+<p align="center">
+  <img width="420" src="https://getaiatlas.com/api/badge/pop123-ux" alt="AI-Atlas card">
+</p>
+
 ### Outdated
 <details>
  <summary><strong>Click to expand list</strong></summary>
@@ -1985,14 +1993,6 @@ One SVG card for your whole profile: a score out of 100, contribution timeline, 
 📍 For example :
 <p align="center">
   <img width="420" src="https://gh-stats.com/api/ShayManor" alt="gh-stats card">
-</p>
-
-### 112 . [AI-Atlas](https://getaiatlas.com/?ref=beautify-github-profile)
-A live card that maps your AI engineering skills across six fields (Machine Learning, Computer Vision, Data Science, NLP & LLMs, AI Agents, MLOps), scored from the code in your public repositories rather than stars or followers, with a global leaderboard rank. Map your profile once and the card updates whenever you rescan. One line of markdown, free.
-
-📍 For example :
-<p align="center">
-  <img width="420" src="https://getaiatlas.com/api/badge/pop123-ux" alt="AI-Atlas card">
 </p>
 
 ### 115 . [Terminal Typing SVG](https://github.com/VaidikV/terminal-typing-svg)
