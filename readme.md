@@ -40,6 +40,7 @@ How are you? If you want to make the look of your github profile more beautiful,
   - [⚙️ Profile Generator ](#%EF%B8%8F-profile-generator-)
   - [😉 Emojis ](#-emojis)
 - [Give A Star ⭐](#give-a-star-)
+- [💙 Support Me](#-support-me)
 
 # 📌 The first step : Set up the GitHub Repository
 Create a repository with your GitHub username 👇
@@ -2209,3 +2210,29 @@ All the Microsoft animated fluent emojis are available in one place and ready to
 # Give A Star ⭐
 
 You can also give this repository a star to show more people and they can use this repository
+
+# 💙 Support Me
+
+If this repository helped you, you can support me voluntarily so I can keep maintaining it and building more free tools. Everything here stays free, no pressure. 🙏
+
+<details>
+ <summary><strong>Click to expand list</strong></summary>
+
+Each address supports its network's native coin and the tokens on that network.
+
+### Crypto
+
+- **TON** — `UQBF_lHUaChxVW1ALJOXAAxTezTh0wdnDpPPfYeHxghbaHir`
+- **Ethereum & EVM-compatible networks** (Ethereum, BNB Smart Chain, Base, Arbitrum, Optimism, Polygon, Avalanche, Monad, Hyperliquid, Arc, Robinhood) — `0x07b52D276215E77962F3C994B1C5c5E829D88231`
+- **Solana (SOL)** — `DcKQymDJstLBWZjLNrdFibtmGgax4YkJM52pmM2Si42G`
+- **Bitcoin (BTC)** — `bc1plw30ju7p042yevgrdrjf27apskfpyczmf2g743u7e53wgurk4xhsjwczk3`
+- **Litecoin (LTC)** — `ltc1pq3gp6fsf7v4spph3dkz8jlml0cvw2g4l699qwzvsxkqmh4twm0lqc8yszu`
+- **Bitcoin Cash (BCH)** — `qp09n7y2564urmc6ucrf80hvr8gv668gwckp0xxuq7`
+- **Dogecoin (DOGE)** — `DBnhm3h44wDZCpMvBHULbwG87iMi2uf7gt`
+- **Tron (TRX)** — `TGn5EoNHrLDdG57VvxH99V9HX6iQesbQac`
+
+### Bank card (Iran)
+
+- **Reza Shakeri** — `6219 8618 0808 5970`
+
+</details>
