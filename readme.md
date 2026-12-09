@@ -40,7 +40,7 @@ How are you? If you want to make the look of your github profile more beautiful,
   - [⚙️ Profile Generator ](#%EF%B8%8F-profile-generator-)
   - [😉 Emojis ](#-emojis)
 - [Give A Star ⭐](#give-a-star-)
-- [Support Me ❤️](#-support-me)
+- [Support Me ❤️](#support-me)
 
 # 📌 The first step : Set up the GitHub Repository
 Create a repository with your GitHub username 👇
@@ -2210,6 +2210,8 @@ All the Microsoft animated fluent emojis are available in one place and ready to
 # Give A Star ⭐
 
 You can also give this repository a star to show more people and they can use this repository
+
+<a id="support-me"></a>
 
 # Support Me ❤️
 
