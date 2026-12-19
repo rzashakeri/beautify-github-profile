@@ -2057,6 +2057,16 @@ Swiss spec-sheet GitHub profile SVG cards (495×195) with a 5-axis radar chart a
   <img width="495" src="https://autohorse.top/api/card/torvalds.svg" alt="AutoHorse GitHub Spec-Sheet Card">
 </p>
 
+### 120 . [Open Source Tree](https://github.com/jakalijey/open-source-tree)
+
+Your last twelve months of open source as a living 3D tree. Each merged pull request in someone else's repository is a leaf, the projects they went to are the roots, outside contributors are birds, package downloads are fireflies, and your best OpenSSF criticality score is the phase of the moon. A GitHub Action redraws it every night as an animated image, and clicking it opens the scene so you can walk around the tree. No server and no sign-up.
+
+📍 For example :
+
+<p align="center">
+  <a href="https://jakalijey.github.io/open-source-tree/?u=jakalijey"><img width="720" src="https://raw.githubusercontent.com/jakalijey/open-source-tree/main/docs/tree.webp" alt="Open Source Tree"></a>
+</p>
+
 </details>
 
 </details>
