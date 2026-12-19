@@ -2032,6 +2032,16 @@ A chess game for your profile README that visitors play by clicking the board it
   <a href="https://github.com/DBordeleau"><img width="272" src="https://profile-chess.bannon-pay.workers.dev/board.svg" alt="Markdown Chess board"></a>
 </p>
 
+### 119 . [AutoHorse](https://github.com/autohorsetoplab/autohorse)
+
+Swiss spec-sheet GitHub profile SVG cards (495×195) with a 5-axis radar chart and zero rate-limits. Includes paper and dark themes (light/dark auto-switching via `<picture>`), edge-cached on Cloudflare Workers with no token or sign-up. Build and preview snippets on [autohorse.top](https://autohorse.top).
+
+📍 For example :
+
+<p align="center">
+  <img width="495" src="https://autohorse.top/api/card/torvalds.svg" alt="AutoHorse GitHub Spec-Sheet Card">
+</p>
+
 </details>
 
 </details>
