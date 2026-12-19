@@ -1847,6 +1847,21 @@ Turn your contribution graph into animated SVG art: candlestick stock charts, Ga
   </a>
 </div>
 
+### 115 . [Tianji Ziwei Daily Pillar](https://github.com/xuejinwei97/tianji-ziwei-skill)
+
+A live daily SVG badge displaying the deterministic Chinese Sexagenary Cycle (Heavenly Stem & Earthly Branch) daily pillar, solar term, and dominant Five Element. Zero API key or setup required, edge-cached and auto-updated daily, with `lang` (`en`, `zh-cn`, `zh-tw`) and `theme` (`dark`, `light`) query parameters—interactive preview and embed generator at [tianji-ziwei-a26.pages.dev/embed/](https://tianji-ziwei-a26.pages.dev/embed/).
+
+📍 For example :
+
+<div align="center">
+  <a href="https://tianji-ziwei-a26.pages.dev/embed/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://ai-al-www.u4232816.nyat.app:49906/api/badge/daily.svg?lang=en&theme=dark" />
+      <img width="360" alt="Tianji Ziwei Daily Pillar live SVG badge" src="https://ai-al-www.u4232816.nyat.app:49906/api/badge/daily.svg?lang=en&theme=light" />
+    </picture>
+  </a>
+</div>
+
 ### Outdated
 <details>
  <summary><strong>Click to expand list</strong></summary>
