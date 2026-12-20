@@ -2067,6 +2067,21 @@ Your last twelve months of open source as a living 3D tree. Each merged pull req
   <a href="https://jakalijey.github.io/open-source-tree/?u=jakalijey"><img width="720" src="https://raw.githubusercontent.com/jakalijey/open-source-tree/main/docs/tree.webp" alt="Open Source Tree"></a>
 </p>
 
+### 121 . [GitReceipt](https://github.com/gitreceipt/gitreceipt)
+
+Verifiable static SVG receipts for your merged external open-source pull requests. Generated on a dedicated `gitreceipt-data` branch via GitHub Actions with zero PAT and zero backend servers, featuring 4 light/dark themes (`receipt`, `github`, `emission`, `rail`) and client-side offline verification at [gitreceipt.org](https://gitreceipt.org/).
+
+📍 For example :
+
+<p align="center">
+  <a href="https://gitreceipt.org/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gitreceipt/gitreceipt/main/docs/assets/previews/receipt-dark.svg" />
+      <img width="348" src="https://raw.githubusercontent.com/gitreceipt/gitreceipt/main/docs/assets/previews/receipt-light.svg" alt="GitReceipt external open-source PR ledger card" />
+    </picture>
+  </a>
+</p>
+
 </details>
 
 </details>
