@@ -2082,6 +2082,19 @@ Verifiable static SVG receipts for your merged external open-source pull request
   </a>
 </p>
 
+### 122 . [GitHub Widgets Community](https://github.com/mrcandev/github-widgets-community)
+
+Build a contribution streak or repository language chart in the [editor](https://widgets.mrcan.dev/?lang=en). Embed the live card or use GitHub Actions to save the SVG in your own repository.
+
+📍 For example :
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://widgets.mrcan.dev/v1/languages.svg?user=mrcandev&amp;repo=SimerayCom/tugra&amp;theme=dark&amp;lang=en" />
+    <img width="480" src="https://widgets.mrcan.dev/v1/languages.svg?user=mrcandev&amp;repo=SimerayCom/tugra&amp;theme=light&amp;lang=en" alt="Code by language in SimerayCom/tugra" />
+  </picture>
+</p>
+
 </details>
 
 </details>
