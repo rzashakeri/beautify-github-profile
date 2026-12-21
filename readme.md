@@ -2083,7 +2083,6 @@ Verifiable static SVG receipts for your merged external open-source pull request
 </p>
 
 ### 122 . [GitHub Widgets Community](https://github.com/mrcandev/github-widgets-community)
-### 123 [T180 GitGalaxy](https://github.com/TPECKA180/T180-GitGalaxy) | Transform your repositories, releases and commits into an animated SVG galaxy, automatically updated through GitHub Actions. | ![T180 GitGalaxy](https://raw.githubusercontent.com/TPECKA180/T180-GitGalaxy/1.1.0/assets/gitgalaxy/galaxy.svg) |
 
 Build a contribution streak or repository language chart in the [editor](https://widgets.mrcan.dev/?lang=en). Embed the live card or use GitHub Actions to save the SVG in your own repository.
 
@@ -2095,6 +2094,16 @@ Build a contribution streak or repository language chart in the [editor](https:/
     <img width="480" src="https://widgets.mrcan.dev/v1/languages.svg?user=mrcandev&amp;repo=SimerayCom/tugra&amp;theme=light&amp;lang=en" alt="Code by language in SimerayCom/tugra" />
   </picture>
 </p>
+### 123 . [T180 GitGalaxy](https://github.com/TPECKA180/T180-GitGalaxy)
+
+Transform your repositories, releases and commits into an animated SVG galaxy, automatically updated through GitHub Actions.
+
+📍 For example :
+
+<p align="center">
+  <img width="720" src="https://raw.githubusercontent.com/TPECKA180/T180-GitGalaxy/1.1.0/assets/gitgalaxy/galaxy.svg" alt="T180 GitGalaxy" />
+</p>
+
 
 </details>
 
