@@ -2094,6 +2094,16 @@ Build a contribution streak or repository language chart in the [editor](https:/
     <img width="480" src="https://widgets.mrcan.dev/v1/languages.svg?user=mrcandev&amp;repo=SimerayCom/tugra&amp;theme=light&amp;lang=en" alt="Code by language in SimerayCom/tugra" />
   </picture>
 </p>
+### 123 . [T180 GitGalaxy](https://github.com/TPECKA180/T180-GitGalaxy)
+
+Transform your repositories, releases and commits into an animated SVG galaxy, automatically updated through GitHub Actions.
+
+📍 For example :
+
+<p align="center">
+  <img width="720" src="https://raw.githubusercontent.com/TPECKA180/T180-GitGalaxy/1.1.0/assets/gitgalaxy/galaxy.svg" alt="T180 GitGalaxy" />
+</p>
+
 
 </details>
 
