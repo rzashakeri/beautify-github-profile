@@ -2104,6 +2104,19 @@ Transform your repositories, releases and commits into an animated SVG galaxy, a
   <img width="720" src="https://raw.githubusercontent.com/TPECKA180/T180-GitGalaxy/1.1.0/assets/gitgalaxy/galaxy.svg" alt="T180 GitGalaxy" />
 </p>
 
+### 124 . [Print My Year](https://github.com/StayPirate/print-my-year)
+
+A GitHub Action that turns your contribution graph into an animated SVG: a 3D printer that prints your year, layer by layer.
+
+📍 For example :
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/StayPirate/print-my-year/print-my-year/dark.svg" />
+    <img width="720" src="https://raw.githubusercontent.com/StayPirate/print-my-year/print-my-year/light.svg" alt="Print My Year" />
+  </picture>
+</p>
+
 
 </details>
 
