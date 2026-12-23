@@ -2131,6 +2131,20 @@ A zero-dependency GitHub Action (Python 3 stdlib only) that turns your contribut
   </picture>
 </p>
 
+### 126 . [mootrics](https://github.com/Navesz/mootrics)
+
+Your contribution graph as a pasture where a UFO steals the cows. A zero-dependency GitHub Action that draws animated SVGs in dark, light and phone versions, with 6 themes and 4 animals. Try it with your username in the [playground](https://navesz.github.io/mootrics/).
+
+📍 For example :
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Navesz/mootrics/main/docs/img/abduction-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Navesz/mootrics/main/docs/img/abduction-light.svg" />
+    <img width="720" src="https://raw.githubusercontent.com/Navesz/mootrics/main/docs/img/abduction-dark.svg" alt="mootrics: a contribution graph drawn as a pasture, with a UFO beaming up a cow" />
+  </picture>
+</p>
+
 
 </details>
 
