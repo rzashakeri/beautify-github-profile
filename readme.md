@@ -2117,6 +2117,20 @@ A GitHub Action that turns your contribution graph into an animated SVG: a 3D pr
   </picture>
 </p>
 
+### 125 . [GitHub Profile Circuit](https://github.com/MatinBodaghi/github-profile-circuit)
+
+A zero-dependency GitHub Action (Python 3 stdlib only) that turns your contribution graph into an animated printed circuit board SVG with 5 solder-mask themes, horizontal signal pulses, and dark/light mode support.
+
+📍 For example :
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MatinBodaghi/github-profile-circuit/main/dist/pcb-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MatinBodaghi/github-profile-circuit/main/dist/pcb-light.svg" />
+    <img width="720" src="https://raw.githubusercontent.com/MatinBodaghi/github-profile-circuit/main/dist/pcb-dark.svg" alt="GitHub Profile Circuit" />
+  </picture>
+</p>
+
 
 </details>
 
