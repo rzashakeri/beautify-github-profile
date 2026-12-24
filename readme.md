@@ -1862,6 +1862,20 @@ A live daily SVG badge displaying the deterministic Chinese Sexagenary Cycle (He
   </a>
 </div>
 
+### 116 . [Contribution Invaders](https://github.com/KrasimirKralev/contribution-invaders)
+
+A GitHub Action that turns your contribution graph into a self-playing arcade game: a ship shoots down one invader for every day you contributed. It draws an animated SVG in a light and a dark version, with a new game every day.
+
+📍 For example :
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KrasimirKralev/contribution-invaders/main/docs/demo-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/KrasimirKralev/contribution-invaders/main/docs/demo-light.svg" />
+    <img width="720" src="https://raw.githubusercontent.com/KrasimirKralev/contribution-invaders/main/docs/demo-dark.svg" alt="Contribution Invaders: a made-up contribution year played as an arcade game" />
+  </picture>
+</p>
+
 ### Outdated
 <details>
  <summary><strong>Click to expand list</strong></summary>
