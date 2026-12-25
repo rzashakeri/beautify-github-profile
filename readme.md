@@ -1876,6 +1876,21 @@ A GitHub Action that turns your contribution graph into a self-playing arcade ga
   </picture>
 </p>
 
+### 117 . [commits.sh](https://commits.sh/badges)
+
+Your GitHub contributions as a stock chart: a year of contributions per day drawn as candles, plus 52-week commits, peak week, busiest day, active days and streaks. A live SVG card for any username, with no token, sign-up or GitHub Action, in light and dark versions. Copy yours from the [badge page](https://commits.sh/badges). An optional Mac app adds AI token usage cards.
+
+📍 For example :
+
+<p align="center">
+  <a href="https://commits.sh/maxmoneycash">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://commits.sh/api/badge?handle=maxmoneycash&style=pro-classic&theme=dark" />
+      <img width="480" src="https://commits.sh/api/badge?handle=maxmoneycash&style=pro-classic&theme=light" alt="commits.sh card: GitHub contributions per day as a candle chart, with a 52-week snapshot" />
+    </picture>
+  </a>
+</p>
+
 ### Outdated
 <details>
  <summary><strong>Click to expand list</strong></summary>
