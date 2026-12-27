@@ -407,6 +407,14 @@ A small market-stall sign for your profile README that links to your stall: one 
   <a href="https://juw12.github.io/makerstall/?u=juw12"><img src="https://juw12.github.io/makerstall/badge.svg" alt="My stall on Makerstall"></a>
 </p>
 
+### 35 . [Buy Me a Tokens badge](https://github.com/Renanuya/buymeatokens-oss)
+A live SVG badge for your README that shows how much support you have received for the AI tools behind your projects. It links to your support page and comes in several styles and themes. Sign in with GitHub at [buymeatokens.com](https://buymeatokens.com) and copy the badge.
+
+📍 For example :
+<p align="center">
+  <a href="https://buymeatokens.com/renanuya"><img src="https://buymeatokens.com/api/badge/renanuya?style=pill" alt="Buy me AI tokens"></a>
+</p>
+
 ---
 
 </details>
