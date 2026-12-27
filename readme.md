@@ -1905,6 +1905,18 @@ Shows where your merged pull requests ended up: the npm, PyPI and Cargo packages
   </picture>
 </p>
 
+### 119 . [Git by Rail](https://github.com/kkm6744/git-by-rail)
+
+Turn 52 weeks of GitHub contributions into a pixel train. Each carriage holds one week, and brighter windows mark busier days. A pointer on the calendar follows the carriage crossing the bridge. [Open the editor](https://kkm6744.github.io/git-by-rail/?theme=aurora&strip=1) to export an animated SVG for your README, or use the GitHub Action to update it daily.
+
+📍 For example :
+
+<p align="center">
+  <a href="https://kkm6744.github.io/git-by-rail/?theme=aurora&amp;strip=1">
+    <img width="720" src="https://raw.githubusercontent.com/kkm6744/git-by-rail/v1.1.0/media/aurora.svg" alt="A train crosses a bridge under the northern lights. The seven windows on each carriage match the days in one column of the sample calendar below." />
+  </a>
+</p>
+
 ### Outdated
 <details>
  <summary><strong>Click to expand list</strong></summary>
