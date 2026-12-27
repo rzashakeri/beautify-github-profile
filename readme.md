@@ -1891,6 +1891,20 @@ Your GitHub contributions as a stock chart: a year of contributions per day draw
   </a>
 </p>
 
+### 118 . [Machcone](https://github.com/taiwancapex/machcone)
+
+Shows where your merged pull requests ended up: the npm, PyPI and Cargo packages of the projects that merged them, and how many packages depend on each. No token, sign-up or GitHub Action. Make a map once at [machcone.taiwancapex.com](https://machcone.taiwancapex.com), then copy the card with "Add to README".
+
+📍 For example :
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/taiwancapex/machcone/main/docs/card-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/taiwancapex/machcone/main/docs/card-light.svg" />
+    <img width="480" src="https://raw.githubusercontent.com/taiwancapex/machcone/main/docs/card-light.svg" alt="Machcone card of an invented account: three packages with the number of packages that depend on each" />
+  </picture>
+</p>
+
 ### Outdated
 <details>
  <summary><strong>Click to expand list</strong></summary>
