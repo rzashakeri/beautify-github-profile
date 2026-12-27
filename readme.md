@@ -1633,7 +1633,7 @@ Google's Moma Badges for GitHub
 
 📍 For example :
 
-![My Badges Screenshot](/screenshots/my-badges.png)
+![My Badges Screenshot](screenshots/my-badges.png)
 
 ### 95 . [GitHub Language Stats](https://github.com/StefVuck/Github-Language-Stats)
 
