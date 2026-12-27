@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/rzashakeri/beautifygithubprofile/master/cover-repo.jpg">
+<img src="screenshots/cover-repo.jpg" alt="Beautiful GitHub Profile Cover">
 
 <p align="center">
   <a href="https://www.producthunt.com/posts/beautify-github-profile?utm_source=badge-featured&utm_medium=badge&utm_souce=badge-beautify&#0045;github&#0045;profile" target="_blank">
@@ -45,7 +45,7 @@ How are you? If you want to make the look of your github profile more beautiful,
 # 📌 The first step : Set up the GitHub Repository
 Create a repository with your GitHub username 👇
 
-<img src="name.png">
+<img alt="" src="screenshots/name.png">
 
 Template : 👇
 ```
@@ -1142,7 +1142,7 @@ Updates README with Todoist Stats of a user
 
 📍 For example :
 <p align="center">
-  <img src="todoist-stat.png/" width=400 alt="Todoist Readme">
+  <img src="screenshots/todoist-stat.png" width=400 alt="Todoist Readme">
 </p>
 
 ### 47 . [Github Readme Quotes](https://github.com/shravan20/github-readme-quotes)
@@ -1314,7 +1314,7 @@ Terminal Gif Maker is a tool for creating code samples in the terminal interface
 
 📍 For example :
 <p align="center">
-  <img src="./terminal.gif" alt="terminal gif">
+  <img src="screenshots/terminal.gif" alt="terminal gif">
 </p>
 
 ### 64 . [Spotify Data Card](https://github.com/magic-ike/spotify-data-card)
@@ -1322,7 +1322,7 @@ Show your Spotify activity on your GitHub profile README.
 
 📍 For example :
 <p align="center">
-  <img src="spotify-data-card.svg" alt="Spotify Data Card" width=720>
+  <img src="screenshots/spotify-data-card.svg" alt="Spotify Data Card" width=720>
 </p>
 
 ### 65 . [techstack generator](https://github.com/qkrdmstlr3/techstack-generator)
@@ -1540,7 +1540,7 @@ Your 2025 coding journey, visualized.
 📍 For example :
 
 <a href="https://git-wrapped.com/profiles/rzashakeri">
-  <img src="git-wrapped-rzashakeri.png" alt="GitHub Wrapped" width="300">
+  <img src="screenshots/git-wrapped-rzashakeri.png" alt="GitHub Wrapped" width="300">
 </a>
 
 ### 85 . [GitHub Contribution Card](https://github.com/FrancoStino/github-contribution-card)
@@ -1633,7 +1633,7 @@ Google's Moma Badges for GitHub
 
 📍 For example :
 
-![](/my-badges.png)
+![My Badges Screenshot](/screenshots/my-badges.png)
 
 ### 95 . [GitHub Language Stats](https://github.com/StefVuck/Github-Language-Stats)
 
@@ -1650,9 +1650,9 @@ Vaunt is a fun way to show off your open-source skills! Developers can showcase 
 
 📍 For example :
 
-<img src="./vaunt-contributors.png" width="350">
-<img src="./vaunt-card.png" width="350">
-<img src="./vaunt-achievements.png" width="300">
+<img src="screenshots/vaunt-contributors.png" width="350">
+<img src="screenshots/vaunt-card.png" width="350">
+<img src="screenshots/vaunt-achievements.png" width="300">
 
 ---
 
@@ -1944,7 +1944,7 @@ Showcase your github stats on your profile README.md
 
 📍 For example :
 <p align="center">
-  <img src="readme.png" width=720 alt="readme.png">
+  <img src="screenshots/readme.png" width=720 alt="readme.png">
 </p>
 
 ### 104 . [Readme Pagespeed Insights](https://github.com/ankurparihar/readme-pagespeed-insights)
@@ -1960,7 +1960,7 @@ GitHub Wrapped, inspired by Spotify Wrapped
 
 📍 For example :
 <p align="center">
-  <img src="wrapped.png" style="max-width: 100%;" max-width="100%" alt="Wrapped">
+  <img src="screenshots/wrapped.png" style="max-width: 100%;" max-width="100%" alt="Wrapped">
 </p>
 
 ### 106 . [Pimp My Readme](https://github.com/joshdsouza8/pimp-my-readme)

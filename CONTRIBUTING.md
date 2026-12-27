@@ -23,6 +23,8 @@ Please note we have a code of conduct, please follow it in all your interactions
    
     example image for tool 
 
+5. Add any screenshots to the `screenshots` folder.
+
 ## Code of Conduct
 
 ### Our Pledge

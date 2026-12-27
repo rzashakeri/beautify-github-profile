@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/rzashakeri/beautifygithubprofile/master/cover-repo.jpg">
+<img src="screenshots/cover-repo.jpg" alt="Beautiful GitHub Profile Cover">
 
 <p align="center">
   <a href="https://www.producthunt.com/posts/beautify-github-profile?utm_source=badge-featured&utm_medium=badge&utm_souce=badge-beautify&#0045;github&#0045;profile" target="_blank">
@@ -40,7 +40,7 @@
 
 # 📌 قدم اول: راه‌اندازی مخزن گیت‌هاب  
 یک مخزن با نام کاربری گیت‌هاب خود بسازید 👇
-<img src="name.png">
+<img src="screenshots/name.png" alt="name.png">
 
 الگو : 👇
 ```
@@ -366,7 +366,7 @@ Stardev هر کاربر و مخزن گیت‌هاب را بر اساس زبان 
 
 📍 به عنوان مثال :
 <p align="center">
-  <img src="todoist-stat.png/" width=400 alt="Todoist Readme">
+  <img src="screenshots/todoist-stat.png" width=400 alt="Todoist Readme">
 </p>
 
 ### 2 . [GitHub Stats Extended](https://github.com/stats-organization/github-stats-extended)
@@ -489,7 +489,7 @@ Stardev هر کاربر و مخزن گیت‌هاب را بر اساس زبان 
 
 📍 به عنوان مثال:
 <p align="center">
-  <img src="readme.png" width=720 alt="readme.png">
+  <img src="screenshots/readme.png" width=720 alt="readme.png">
 </p>
 
 ### 15. [شوخی‌های README](https://github.com/ABSphreak/readme-jokes)
@@ -983,7 +983,7 @@ GitHub Wrapped، الهام گرفته از Spotify Wrapped
 
 📍 به عنوان مثال:
 <p align="center">
-  <img src="wrapped.png" style="max-width: 100%;" max-width="100%" alt="Wrapped">
+  <img src="screenshots/wrapped.png" style="max-width: 100%;" max-width="100%" alt="Wrapped">
 </p>
 
 ### 36 . [GitHub Spray](https://github.com/Annihil/github-spray)
@@ -1220,7 +1220,7 @@ Moon.svg فاز فعلی ماه را به صورت لحظه‌ای نمایش م
 
 📍 به عنوان مثال:  
 <p align="center">  
-  <img src="./terminal.gif" alt="terminal gif">  
+  <img src="screenshots/terminal.gif" alt="terminal gif">  
 </p>  
 
 ### 58. [کارت داده اسپاتیفای](https://github.com/magic-ike/spotify-data-card)  
@@ -1228,7 +1228,7 @@ Moon.svg فاز فعلی ماه را به صورت لحظه‌ای نمایش م
 
 📍 به عنوان مثال:  
 <p align="center">  
-  <img src="spotify-data-card.svg" alt="Spotify Data Card" width=720>  
+  <img src="screenshots/spotify-data-card.svg" alt="Spotify Data Card" width=720>  
 </p>  
 
 ### 59. [گراف فعالیت گیت‌هاب](https://github.com/Ashutosh00710/github-readme-activity-graph)  
