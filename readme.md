@@ -2174,6 +2174,16 @@ Your contribution graph as a pasture where a UFO steals the cows. A zero-depende
   </picture>
 </p>
 
+### 127 . [repo-beetles](https://github.com/vanthienha199/repo-beetles)
+
+Every public repo of a GitHub account becomes a beetle pinned in a museum drawer. Forks grow the horns, stars colour the pin, repo size makes the body and old repos get grooves. It saves one SVG for your profile README and needs no packages. Try it with your username on the [page](https://vanthienha199.github.io/repo-beetles/).
+
+📍 For example :
+
+<p align="center">
+  <img width="720" src="https://raw.githubusercontent.com/vanthienha199/repo-beetles/main/gallery/nasa.svg" alt="repo-beetles: the public repos of the account nasa drawn as 24 beetles in a museum drawer" />
+</p>
+
 
 </details>
 
