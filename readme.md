@@ -1937,6 +1937,18 @@ One volume slider, shared live by everybody on earth. The animated SVG is the sl
   </a>
 </p>
 
+### 121 . [Badgepath](https://github.com/kr1shhna/badgepath)
+
+See how close you are to your next Pull Shark, Galaxy Brain and Starstruck milestones with a pixel-art README card. [Try the dashboard](https://kr1shhna.github.io/badgepath/) without signing in for estimates based on public GitHub activity.
+
+📍 For example :
+
+<p align="center">
+  <a href="https://kr1shhna.github.io/badgepath/">
+    <img src="https://kr1shhna.github.io/badgepath/card.svg" alt="Badgepath card showing progress toward Pull Shark, Galaxy Brain and Starstruck milestones" />
+  </a>
+</p>
+
 ### Outdated
 <details>
  <summary><strong>Click to expand list</strong></summary>
