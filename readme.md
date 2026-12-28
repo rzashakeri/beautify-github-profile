@@ -1925,6 +1925,18 @@ Turn 52 weeks of GitHub contributions into a pixel train. Each carriage holds on
   </a>
 </p>
 
+### 120 . [The World's Volume](https://github.com/Yvsleyen00941/world-volume)
+
+One volume slider, shared live by everybody on earth. The animated SVG is the slider as it is right now, with the country of whoever set it last. A click takes your visitors to [the slider itself](https://yorben.me/volume/), where they can change it, also on your profile.
+
+📍 For example :
+
+<p align="center">
+  <a href="https://yorben.me/volume/">
+    <img width="480" src="https://world-volume.yorben.workers.dev/badge.svg" alt="The world's volume, live: a number in a sea that is as high as the volume" />
+  </a>
+</p>
+
 ### Outdated
 <details>
  <summary><strong>Click to expand list</strong></summary>
