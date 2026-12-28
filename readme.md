@@ -1937,6 +1937,18 @@ One volume slider, shared live by everybody on earth. The animated SVG is the sl
   </a>
 </p>
 
+### 122 . [questlog](https://github.com/BaranDev/questlog-github-stats)
+
+Your GitHub stats, top languages, streak and last twelve months as pixel art scenes, for your profile (or any of your documents). There are 16 scenes to pick from, and the campfire grows with your streak. Type your GitHub name on [questlog.cc](https://questlog.cc), pick a card and copy one line, no sign in.
+
+📍 For example :
+
+<p align="center">
+  <a href="https://questlog.cc">
+    <img src="https://questlog.cc/BaranDev/stats/forest" alt="questlog stats card: level, commits, pull requests and stars next to a campfire in a pixel art forest" />
+  </a>
+</p>
+
 ### Outdated
 <details>
  <summary><strong>Click to expand list</strong></summary>
