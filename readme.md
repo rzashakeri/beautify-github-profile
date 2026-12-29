@@ -1961,6 +1961,18 @@ Your GitHub stats, top languages, streak and last twelve months as pixel art sce
   </a>
 </p>
 
+### 123 . [Readme Header](https://github.com/e-Russo/readme-header)
+
+A minimal, typographic header for your profile README: a large title, small labels and a quietly animated dot grid. Light and dark versions switch with the visitor's GitHub theme, and date tokens like `{year}` keep it current. Build yours in the [playground](https://header.emanuele.app).
+
+📍 For example :
+
+<p align="center">
+  <a href="https://header.emanuele.app">
+    <img width="720" src="https://header.emanuele.app/header.svg?title=Readme%7CHeader&left=BEAUTIFY&right=%7Byear%7D" alt="Readme Header: a large two-line title, small labels and an animated dot grid" />
+  </a>
+</p>
+
 ### Outdated
 <details>
  <summary><strong>Click to expand list</strong></summary>
