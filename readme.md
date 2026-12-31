@@ -1973,6 +1973,18 @@ A minimal, typographic header for your profile README: a large title, small labe
   </a>
 </p>
 
+### 124 . [Commit Planet](https://github.com/planedaro/commit-planet)
+
+Your contribution graph as the collar of a furry cat planet. A tree grows with your active days, butterflies join for streaks of five days or more, and the cat falls asleep after a few quiet days. A GitHub Action redraws it every night, with no server and no key to create. Type your user name on the [page](https://planedaro.github.io/commit-planet/) to see your own cat, no sign in.
+
+📍 For example :
+
+<p align="center">
+  <a href="https://planedaro.github.io/commit-planet/">
+    <img width="720" src="https://raw.githubusercontent.com/planedaro/commit-planet/main/docs/planet.svg" alt="Commit Planet: a furry cat planet with a tree on its head, wearing the contribution graph as its collar" />
+  </a>
+</p>
+
 ### Outdated
 <details>
  <summary><strong>Click to expand list</strong></summary>
